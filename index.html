@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App (Real Version)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🌤 Weather App</h1>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="city">Search by City</label>
+
+      <div class="row">
+        <input id="city" type="text" placeholder="e.g., Freetown" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <!-- Units -->
+      <div class="row row-units">
+        <span class="hint">Units:</span>
+        <button id="celsiusBtn" class="unit-btn">°C</button>
+        <button id="fahrenheitBtn" class="unit-btn">°F</button>
+      </div>
+
+      <div class="row">
+        <button id="locBtn">Use My Location</button>
+        <span class="hint"><code></code></span>
+      </div>
+    </section>
+
+    <section id="status" class="status"></section>
+
+    <!-- Recent Searches -->
+    <section id="recent" class="recent hidden">
+      <div class="recent-header">
+        <h3>Recent Searches</h3>
+        <button id="clearRecentBtn" class="link-btn">Clear</button>
+      </div>
+      <div id="recentList" class="recent-list"></div>
+    </section>
+
+    <!-- Weather Card -->
+    <section id="result" class="card hidden">
+      <div class="city-line">
+        <h2 id="cityName">—</h2>
+        <span id="desc">—</span>
+      </div>
+
+      <div class="grid">
+        <div class="metric">
+          <div class="value" id="temp">—</div>
+          <div class="label">Temperature</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="feelsLike">—</div>
+          <div class="label">Feels Like</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="humidity">—</div>
+          <div class="label">Humidity</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="wind">—</div>
+          <div class="label">Wind</div>
+        </div>
+      </div>
+
+      <div class="extra-grid">
+        <div class="metric">
+          <div class="value" id="pressure">—</div>
+          <div class="label">Pressure</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="clouds">—</div>
+          <div class="label">Cloudiness</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="sunrise">—</div>
+          <div class="label">Sunrise</div>
+        </div>
+        <div class="metric">
+          <div class="value" id="sunset">—</div>
+          <div class="label">Sunset</div>
+        </div>
+      </div>
+
+      <div class="icon-row">
+        <img id="icon" alt="weather icon" />
+        <span id="updated">—</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>CIS 332 — Weather App</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
